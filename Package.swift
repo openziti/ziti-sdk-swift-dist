@@ -2,8 +2,8 @@
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 import PackageDescription
 
-let version = "0.42.2"
-let checksum = "0a20dfd3edaa95916c5b9266b855692751b65c47bfc859f03c98c8d6496ded74"
+let version = "0.42.4"
+let checksum = "6539ff037529426ed8b265bd4800fd75f9cbd9763696fbc82aaac6e282615028"
 
 let package = Package(
     name: "CZiti",
